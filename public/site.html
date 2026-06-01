@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AI Career Assistant — Build Your Dream Career with AI</title>
+<meta name="description" content="Create resumes, prepare for interviews, discover career paths, and grow your skills with AI-powered guidance." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="/site.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="#home" class="logo">
+      <span class="logo-mark"><i class="fa-solid fa-brain"></i></span>
+      <span>AI Career <b>Assistant</b></span>
+    </a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#resume">Resume Builder</a></li>
+      <li><a href="#roadmap">Career Roadmap</a></li>
+      <li><a href="#interview">Interview Coach</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#resume" class="btn btn-primary nav-cta">Get Started</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="container hero-grid">
+    <div class="hero-text reveal">
+      <span class="pill"><i class="fa-solid fa-sparkles"></i> Powered by Next-Gen AI</span>
+      <h1>Build Your <span class="gradient-text">Dream Career</span> with AI</h1>
+      <p>Create professional resumes, prepare for interviews, discover career paths, and grow your skills with intelligent AI-powered guidance.</p>
+      <div class="hero-actions">
+        <a href="#resume" class="btn btn-primary"><i class="fa-solid fa-rocket"></i> Start Building</a>
+        <a href="#features" class="btn btn-ghost"><i class="fa-solid fa-play"></i> Watch Demo</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><h3 data-count="10000">0</h3><p>Students Guided</p></div>
+        <div class="stat"><h3 data-count="500">0</h3><p>Partner Companies</p></div>
+        <div class="stat"><h3 data-count="95" data-suffix="%">0</h3><p>Success Rate</p></div>
+        <div class="stat"><h3>24/7</h3><p>AI Support</p></div>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="dashboard glass">
+        <div class="dash-head">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="dash-title">AI Career Dashboard</span>
+        </div>
+        <div class="dash-body">
+          <div class="dash-row">
+            <div class="dash-card">
+              <i class="fa-solid fa-chart-line"></i>
+              <span>Career Score</span>
+              <b>87<small>/100</small></b>
+              <div class="bar"><i style="width:87%"></i></div>
+            </div>
+            <div class="dash-card">
+              <i class="fa-solid fa-briefcase"></i>
+              <span>Matched Roles</span>
+              <b>24</b>
+              <div class="bar"><i style="width:70%"></i></div>
+            </div>
+          </div>
+          <div class="dash-skills">
+            <p>Skill Progress</p>
+            <div class="skill"><span>JavaScript</span><div class="bar"><i style="width:80%"></i></div></div>
+            <div class="skill"><span>React</span><div class="bar"><i style="width:65%"></i></div></div>
+            <div class="skill"><span>System Design</span><div class="bar"><i style="width:45%"></i></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="float-card f1 glass"><i class="fa-solid fa-circle-check"></i> Resume Ready</div>
+      <div class="float-card f2 glass"><i class="fa-solid fa-bolt"></i> +12 New Skills</div>
+      <div class="float-card f3 glass"><i class="fa-solid fa-trophy"></i> Top 5% Match</div>
+    </div>
+  </div>
+</header>
+
+<!-- FEATURES -->
+<section class="section" id="features">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="pill">Features</span>
+      <h2>Everything you need to <span class="gradient-text">launch your career</span></h2>
+      <p>Six AI-powered tools designed to take you from student to professional.</p>
+    </div>
+    <div class="grid features-grid">
+      <div class="feature glass reveal"><div class="ficon"><i class="fa-solid fa-file-lines"></i></div><h3>AI Resume Builder</h3><p>Generate ATS-friendly resumes in minutes with smart suggestions.</p></div>
+      <div class="feature glass reveal"><div class="ficon"><i class="fa-solid fa-comments"></i></div><h3>Interview Coach</h3><p>Practice with realistic questions tailored to your dream role.</p></div>
+      <div class="feature glass reveal"><div class="ficon"><i class="fa-solid fa-route"></i></div><h3>Career Roadmap</h3><p>Step-by-step path to becoming a job-ready professional.</p></div>
+      <div class="feature glass reveal"><div class="ficon"><i class="fa-solid fa-chart-pie"></i></div><h3>Skill Gap Analysis</h3><p>Discover exactly what skills you need to land your next role.</p></div>
+      <div class="feature glass reveal"><div class="ficon"><i class="fa-solid fa-briefcase"></i></div><h3>Job Matching <small>(Demo)</small></h3><p>Get matched with roles based on your skills and goals.</p></div>
+      <div class="feature glass reveal"><div class="ficon"><i class="fa-solid fa-robot"></i></div><h3>AI Mentor <small>(Demo)</small></h3><p>24/7 career mentor answering your every question.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- RESUME BUILDER -->
+<section class="section alt" id="resume">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="pill">Resume Builder</span>
+      <h2>Generate a <span class="gradient-text">professional resume</span> in seconds</h2>
+    </div>
+    <div class="resume-wrap">
+      <form class="resume-form glass reveal" id="resumeForm">
+        <div class="field"><label>Full Name</label><input type="text" name="name" placeholder="Jane Doe" required></div>
+        <div class="field"><label>Email</label><input type="email" name="email" placeholder="jane@email.com" required></div>
+        <div class="field"><label>Phone Number</label><input type="tel" name="phone" placeholder="+1 555 123 4567" required></div>
+        <div class="field"><label>Education</label><textarea name="education" rows="2" placeholder="B.Tech in Computer Science, XYZ University, 2024"></textarea></div>
+        <div class="field"><label>Skills (comma separated)</label><input type="text" name="skills" placeholder="HTML, CSS, JavaScript, React"></div>
+        <div class="field"><label>Experience</label><textarea name="experience" rows="3" placeholder="Frontend Intern at ABC Corp — built dashboards in React..."></textarea></div>
+        <button type="submit" class="btn btn-primary"><i class="fa-solid fa-wand-magic-sparkles"></i> Generate Resume</button>
+      </form>
+      <div class="resume-preview glass reveal" id="resumePreview">
+        <div class="empty"><i class="fa-solid fa-file-circle-plus"></i><p>Fill the form to generate your resume preview.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<section class="section" id="roadmap">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="pill">Career Roadmap</span>
+      <h2>Pick a role, get your <span class="gradient-text">step-by-step plan</span></h2>
+    </div>
+    <div class="tool glass reveal">
+      <label>Choose a career path</label>
+      <select id="roadmapSelect">
+        <option value="">— Select a career —</option>
+        <option>Frontend Developer</option>
+        <option>Backend Developer</option>
+        <option>Full Stack Developer</option>
+        <option>Data Scientist</option>
+        <option>AI Engineer</option>
+        <option>Cyber Security Analyst</option>
+      </select>
+      <div class="roadmap" id="roadmapOutput"></div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILL GAP -->
+<section class="section alt" id="skills">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="pill">Skill Gap Analysis</span>
+      <h2>Know exactly <span class="gradient-text">what's missing</span></h2>
+    </div>
+    <div class="tool glass reveal">
+      <div class="two-col">
+        <div class="field"><label>Your Current Skills (comma separated)</label><input id="currentSkills" type="text" placeholder="HTML, CSS"></div>
+        <div class="field"><label>Desired Career</label>
+          <select id="desiredCareer">
+            <option value="">— Select a career —</option>
+            <option>Frontend Developer</option>
+            <option>Backend Developer</option>
+            <option>Full Stack Developer</option>
+            <option>Data Scientist</option>
+            <option>AI Engineer</option>
+            <option>Cyber Security Analyst</option>
+          </select>
+        </div>
+      </div>
+      <button class="btn btn-primary" id="analyzeBtn"><i class="fa-solid fa-magnifying-glass-chart"></i> Analyze Skills</button>
+      <div class="gap-result" id="gapResult"></div>
+    </div>
+  </div>
+</section>
+
+<!-- INTERVIEW -->
+<section class="section" id="interview">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="pill">Interview Coach</span>
+      <h2>Practice with <span class="gradient-text">real interview questions</span></h2>
+    </div>
+    <div class="tool glass reveal">
+      <label>Pick an interview type</label>
+      <select id="interviewSelect">
+        <option value="">— Select interview type —</option>
+        <option>HR Interview</option>
+        <option>Frontend Interview</option>
+        <option>Data Science Interview</option>
+        <option>AI Engineer Interview</option>
+      </select>
+      <ol class="questions" id="questionsList"></ol>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section class="section alt" id="benefits">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="pill">Why Us</span>
+      <h2>Benefits that <span class="gradient-text">accelerate your career</span></h2>
+    </div>
+    <div class="benefits">
+      <div class="benefit glass reveal"><i class="fa-solid fa-clock"></i><div><h4>Saves Time</h4><p>Automate hours of manual prep into minutes.</p></div></div>
+      <div class="benefit glass reveal"><i class="fa-solid fa-bullseye"></i><div><h4>Personalized Suggestions</h4><p>Advice tailored to your goals and background.</p></div></div>
+      <div class="benefit glass reveal"><i class="fa-solid fa-industry"></i><div><h4>Industry Insights</h4><p>Up-to-date trends from real hiring data.</p></div></div>
+      <div class="benefit glass reveal"><i class="fa-solid fa-comments"></i><div><h4>Better Interview Prep</h4><p>Role-specific questions and answer frameworks.</p></div></div>
+      <div class="benefit glass reveal"><i class="fa-solid fa-file-lines"></i><div><h4>Professional Resume Building</h4><p>ATS-friendly templates that get noticed.</p></div></div>
+      <div class="benefit glass reveal"><i class="fa-solid fa-graduation-cap"></i><div><h4>Continuous Learning</h4><p>Roadmaps that grow with your career.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section" id="testimonials">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="pill">Testimonials</span>
+      <h2>Loved by <span class="gradient-text">students & freshers</span></h2>
+    </div>
+    <div class="grid testimonials">
+      <div class="testimonial glass reveal">
+        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <p>"The resume builder helped me land 4 interviews in 2 weeks. The AI suggestions were spot on."</p>
+        <div class="who"><div class="avatar" style="background:linear-gradient(135deg,#a78bfa,#60a5fa)">PS</div><div><b>Priya Sharma</b><span>Software Engineering Intern</span></div></div>
+      </div>
+      <div class="testimonial glass reveal">
+        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <p>"Skill gap analysis showed exactly what to learn next. I finally felt direction in my career."</p>
+        <div class="who"><div class="avatar" style="background:linear-gradient(135deg,#f472b6,#a78bfa)">RV</div><div><b>Rahul Verma</b><span>Data Analyst Intern</span></div></div>
+      </div>
+      <div class="testimonial glass reveal">
+        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <p>"Interview Coach made me confident. I cracked my dream frontend role on the first attempt."</p>
+        <div class="who"><div class="avatar" style="background:linear-gradient(135deg,#60a5fa,#34d399)">SR</div><div><b>Sneha Reddy</b><span>Frontend Developer</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="section alt" id="pricing">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="pill">Pricing</span>
+      <h2>Start free, <span class="gradient-text">upgrade when ready</span></h2>
+    </div>
+    <div class="pricing">
+      <div class="plan glass reveal">
+        <h3>Free</h3>
+        <div class="price">$0<span>/mo</span></div>
+        <ul>
+          <li><i class="fa-solid fa-check"></i> Resume Builder</li>
+          <li><i class="fa-solid fa-check"></i> Career Suggestions</li>
+          <li><i class="fa-solid fa-check"></i> Interview Questions</li>
+        </ul>
+        <a href="#resume" class="btn btn-ghost">Get Started</a>
+      </div>
+      <div class="plan glass featured reveal">
+        <span class="badge">Most Popular</span>
+        <h3>Premium</h3>
+        <div class="price">$9<span>/mo</span></div>
+        <ul>
+          <li><i class="fa-solid fa-check"></i> AI Mentor</li>
+          <li><i class="fa-solid fa-check"></i> Job Matching</li>
+          <li><i class="fa-solid fa-check"></i> Skill Analysis</li>
+          <li><i class="fa-solid fa-check"></i> Career Roadmaps</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">Go Premium</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="pill">FAQ</span>
+      <h2>Got <span class="gradient-text">questions?</span></h2>
+    </div>
+    <div class="faq">
+      <div class="faq-item glass"><button class="faq-q">How does AI Career Assistant work? <i class="fa-solid fa-plus"></i></button><div class="faq-a"><p>We combine AI with curated career data to help you build resumes, prepare for interviews, and plan a personalized path.</p></div></div>
+      <div class="faq-item glass"><button class="faq-q">Can I use it for free? <i class="fa-solid fa-plus"></i></button><div class="faq-a"><p>Yes — the Free plan includes the resume builder, career suggestions, and interview questions.</p></div></div>
+      <div class="faq-item glass"><button class="faq-q">Is my information secure? <i class="fa-solid fa-plus"></i></button><div class="faq-a"><p>All resume data is processed locally in your browser in this demo. Nothing is sent to a server.</p></div></div>
+      <div class="faq-item glass"><button class="faq-q">Does it support multiple career paths? <i class="fa-solid fa-plus"></i></button><div class="faq-a"><p>Yes — Frontend, Backend, Full Stack, Data Science, AI, Cyber Security and more.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section alt" id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="pill">Contact</span>
+      <h2>Let's <span class="gradient-text">talk careers</span></h2>
+    </div>
+    <div class="contact-wrap">
+      <form class="glass contact-form reveal" id="contactForm">
+        <div class="field"><label>Name</label><input type="text" required placeholder="Your name"></div>
+        <div class="field"><label>Email</label><input type="email" required placeholder="you@email.com"></div>
+        <div class="field"><label>Message</label><textarea rows="4" required placeholder="How can we help?"></textarea></div>
+        <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+        <p class="form-status" id="formStatus"></p>
+      </form>
+      <div class="contact-info glass reveal">
+        <h3>Reach out</h3>
+        <p><i class="fa-solid fa-envelope"></i> hello@aicareerassistant.com</p>
+        <p><i class="fa-brands fa-linkedin"></i> linkedin.com</p>
+        <p><i class="fa-brands fa-github"></i> github.com</p>
+        <p><i class="fa-brands fa-instagram"></i> instagram.com</p>
+        <div class="socials">
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#"><i class="fa-brands fa-github"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="#home" class="logo"><span class="logo-mark"><i class="fa-solid fa-brain"></i></span> AI Career <b>Assistant</b></a>
+      <p class="muted">Build your dream career with AI-powered guidance.</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <a href="#features">Features</a>
+      <a href="#resume">Resume Builder</a>
+      <a href="#roadmap">Career Roadmap</a>
+      <a href="#interview">Interview Coach</a>
+    </div>
+    <div>
+      <h4>Resources</h4>
+      <a href="#faq">FAQ</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div>
+      <h4>Follow</h4>
+      <div class="socials">
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-github"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="copyright">© 2026 AI Career Assistant. All rights reserved.</div>
+</footer>
+
+<script src="/site.js"></script>
+</body>
+</html>
